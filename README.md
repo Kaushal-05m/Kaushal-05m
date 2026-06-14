@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey, I'm Kaushal 👋
 
-<!--
-**Kaushal-05m/Kaushal-05m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Invent. Build. Improve. Repeat.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science Engineering Student
+- 🛠️ Passionate about inventing, building, and improving technology
+- 🤖 Exploring AI, Automation & Emerging Technologies
+- 🌱 Always learning, building and experimenting
+- 🎯 Striving to become a better engineer every day
+
+## 🛠️ Languages & Technologies
+
+- Python
+- C
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## 📚 Currently Learning
+
+- Artificial Intelligence
+- Automation
+- Software Design
+- System Thinking
+- Problem Solving
+
+## 🎯 Goals
+
+- Build impactful technology
+- Solve real-world problems
+- Contribute to open-source projects
+- Continuously improve as an engineer
+
+## 💡 Philosophy
+
+> Invent. Build. Improve. Repeat.
